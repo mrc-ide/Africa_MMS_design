@@ -30,3 +30,6 @@ outputs/*/figures/maps/
 outputs/logs/
 *.log
 .positai
+
+# ── Convergence-exploration scratch (run_explore.sh) ─────────────────────────
+outputs/explore/
